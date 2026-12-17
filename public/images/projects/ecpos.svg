@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Abstract visual for EcPOS">
+  <rect width="1200" height="750" fill="#f4f1ea"/>
+  <rect x="120" y="110" width="960" height="530" rx="18" fill="#fbf9f4" stroke="#171717" stroke-opacity="0.18"/>
+  <rect x="120" y="110" width="960" height="46" rx="18" fill="#171717"/>
+  <rect x="150" y="190" width="300" height="420" rx="12" fill="#efe9dc"/>
+  <rect x="480" y="190" width="300" height="420" rx="12" fill="#efe9dc"/>
+  <rect x="810" y="190" width="240" height="190" rx="12" fill="#efe9dc"/>
+  <rect x="810" y="400" width="240" height="210" rx="12" fill="#efe9dc"/>
+  <rect x="500" y="540" width="260" height="46" rx="23" fill="#171717"/>
+  <circle cx="1010" cy="220" r="6" fill="#ff5a2a"/>
+  <text x="150" y="150" font-family="ui-monospace, monospace" font-size="14" letter-spacing="4" fill="#d7b57a">ECPOS</text>
+</svg>

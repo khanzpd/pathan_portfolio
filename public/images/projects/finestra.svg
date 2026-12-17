@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Abstract visual for Finestra BPA">
+  <rect width="1200" height="750" fill="#101114"/>
+  <g fill="none" stroke="#d7b57a" stroke-opacity="0.35">
+    <rect x="430" y="210" width="340" height="220" rx="8"/>
+    <rect x="470" y="250" width="260" height="28"/>
+    <rect x="470" y="300" width="180" height="16"/>
+    <rect x="470" y="332" width="220" height="16"/>
+    <rect x="470" y="364" width="140" height="16"/>
+  </g>
+  <path d="M430 210 H770" stroke="#ff5a2a" stroke-width="2"/>
+  <circle cx="860" cy="250" r="6" fill="#d7b57a"/>
+  <circle cx="900" cy="310" r="5" fill="#ff5a2a"/>
+  <circle cx="390" cy="420" r="4" fill="#f3efe6"/>
+  <text x="80" y="90" font-family="ui-monospace, monospace" font-size="16" letter-spacing="5" fill="#a39c91">FINESTRA BPA</text>
+  <text x="80" y="150" font-family="Georgia, serif" font-size="48" fill="#f3efe6">Product setup</text>
+  <text x="80" y="640" font-family="ui-monospace, monospace" font-size="14" letter-spacing="3" fill="#d7b57a">BANKING · CONFIGURATION · WORKFLOWS</text>
+</svg>

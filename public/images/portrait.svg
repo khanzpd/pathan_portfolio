@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Monogram for Pathan Dastagiri Khan">
+  <rect width="800" height="1000" fill="#14151a"/>
+  <circle cx="400" cy="430" r="250" fill="none" stroke="#d7b57a" stroke-opacity="0.35"/>
+  <circle cx="400" cy="430" r="188" fill="none" stroke="#f3efe6" stroke-opacity="0.08"/>
+  <path d="M120 760 H680" stroke="#d7b57a" stroke-opacity="0.7"/>
+  <path d="M160 800 H420" stroke="#f3efe6" stroke-opacity="0.16"/>
+  <text x="400" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="168" fill="#d7b57a">PD</text>
+  <text x="120" y="830" font-family="ui-monospace, monospace" font-size="18" letter-spacing="6" fill="#f3efe6">PATHAN DASTAGIRI KHAN</text>
+  <text x="120" y="868" font-family="ui-monospace, monospace" font-size="14" letter-spacing="4" fill="#a39c91">BENGALURU</text>
+  <circle cx="620" cy="854" r="7" fill="#ff5a2a"/>
+  <path d="M48 48 H120 M48 48 V120" fill="none" stroke="#d7b57a"/>
+  <path d="M752 48 H680 M752 48 V120" fill="none" stroke="#d7b57a"/>
+  <path d="M48 952 H120 M48 952 V880" fill="none" stroke="#d7b57a"/>
+  <path d="M752 952 H680 M752 952 V880" fill="none" stroke="#d7b57a"/>
+</svg>

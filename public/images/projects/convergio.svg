@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Abstract visual for RC Convergio">
+  <rect width="1200" height="750" fill="#14151a"/>
+  <g fill="none" stroke="#f3efe6" stroke-opacity="0.08">
+    <path d="M80 80 H1120 M80 190 H1120 M80 360 H1120 M80 530 H1120 M80 670 H1120"/>
+    <path d="M180 40 V710 M420 40 V710 M700 40 V710 M980 40 V710"/>
+  </g>
+  <rect x="80" y="80" width="300" height="250" fill="#1c1d24" stroke="#d7b57a" stroke-opacity="0.8"/>
+  <rect x="420" y="80" width="240" height="110" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.2"/>
+  <rect x="700" y="80" width="240" height="110" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.2"/>
+  <rect x="420" y="220" width="520" height="110" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.2"/>
+  <path d="M460 290 C540 250 620 330 700 270 C780 220 860 300 900 250" fill="none" stroke="#d7b57a" stroke-width="3"/>
+  <rect x="80" y="380" width="180" height="150" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.2"/>
+  <rect x="290" y="380" width="180" height="150" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.2"/>
+  <rect x="500" y="380" width="180" height="150" fill="#1c1d24" stroke="#d7b57a" stroke-opacity="0.45"/>
+  <rect x="690" y="380" width="250" height="290" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.2"/>
+  <circle cx="150" cy="150" r="8" fill="#ff5a2a"/>
+  <text x="120" y="210" font-family="Georgia, serif" font-size="42" fill="#f3efe6">CRM</text>
+  <text x="120" y="255" font-family="ui-monospace, monospace" font-size="14" letter-spacing="3" fill="#d7b57a">HRMS · COMMERCE</text>
+  <text x="80" y="710" font-family="ui-monospace, monospace" font-size="16" letter-spacing="5" fill="#a39c91">RC CONVERGIO</text>
+</svg>

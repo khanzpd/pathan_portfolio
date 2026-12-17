@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Abstract visual for RC Console">
+  <rect width="1200" height="750" fill="#121318"/>
+  <g fill="none" stroke="#d7b57a" stroke-opacity="0.55">
+    <path d="M600 150 V250"/>
+    <path d="M280 390 V300 H920 V390"/>
+    <path d="M280 430 V520"/>
+    <path d="M600 430 V520"/>
+    <path d="M920 430 V520"/>
+  </g>
+  <rect x="500" y="90" width="200" height="70" fill="#1c1d24" stroke="#d7b57a"/>
+  <rect x="160" y="300" width="240" height="90" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.25"/>
+  <rect x="480" y="300" width="240" height="90" fill="#1c1d24" stroke="#d7b57a"/>
+  <rect x="800" y="300" width="240" height="90" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.25"/>
+  <rect x="160" y="520" width="240" height="90" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.18"/>
+  <rect x="480" y="520" width="240" height="90" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.18"/>
+  <rect x="800" y="520" width="240" height="90" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.18"/>
+  <circle cx="600" cy="125" r="6" fill="#ff5a2a"/>
+  <text x="80" y="70" font-family="ui-monospace, monospace" font-size="16" letter-spacing="5" fill="#a39c91">RC CONSOLE</text>
+  <text x="600" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#f3efe6">Partners</text>
+  <text x="280" y="352" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" letter-spacing="2" fill="#d7b57a">SALES</text>
+  <text x="920" y="352" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" letter-spacing="2" fill="#d7b57a">FINANCE</text>
+</svg>

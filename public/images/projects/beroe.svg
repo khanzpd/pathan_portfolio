@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Abstract visual for Beroe Live.ai">
+  <rect width="1200" height="750" fill="#101114"/>
+  <g fill="none" stroke="#d7b57a" stroke-opacity="0.35">
+    <circle cx="620" cy="380" r="90"/>
+    <circle cx="620" cy="380" r="170"/>
+    <circle cx="620" cy="380" r="260"/>
+  </g>
+  <path d="M620 380 L820 250" stroke="#ff5a2a" stroke-width="2"/>
+  <circle cx="620" cy="380" r="8" fill="#d7b57a"/>
+  <circle cx="820" cy="250" r="7" fill="#ff5a2a"/>
+  <circle cx="470" cy="250" r="5" fill="#f3efe6"/>
+  <circle cx="790" cy="520" r="5" fill="#f3efe6"/>
+  <circle cx="430" cy="500" r="4" fill="#d7b57a"/>
+  <text x="80" y="90" font-family="ui-monospace, monospace" font-size="16" letter-spacing="5" fill="#a39c91">BEROE LIVE.AI</text>
+  <text x="80" y="150" font-family="Georgia, serif" font-size="48" fill="#f3efe6">Supplier risk</text>
+  <text x="80" y="640" font-family="ui-monospace, monospace" font-size="14" letter-spacing="3" fill="#d7b57a">CATEGORY · INTELLIGENCE · SEARCH</text>
+</svg>
