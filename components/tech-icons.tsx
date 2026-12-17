@@ -1,6 +1,5 @@
 import type { SimpleIcon } from "simple-icons";
 import {
-  siApachemaven,
   siComposer,
   siCss,
   siDocker,
@@ -59,7 +58,6 @@ const brands: Record<string, SimpleIcon> = {
   Postman: siPostman,
   Composer: siComposer,
   npm: siNpm,
-  Maven: siApachemaven,
   JUnit: siJunit5,
   Stripe: siStripe,
 };
@@ -146,6 +144,31 @@ function Concept({ name }: { name: string }) {
             <rect x="9" y="14" width="6" height="5" rx="1" {...pen} />
           </>
         )}
+      </svg>
+    );
+  }
+
+  if (name === "Inno Setup") {
+    return (
+      <svg viewBox="0 0 256 256" className="h-[22px] w-[22px] shrink-0" aria-hidden="true">
+        <defs>
+          <clipPath id="inno-setup-ball">
+            <circle cx="134" cy="128" r="104" />
+          </clipPath>
+        </defs>
+        <g clipPath="url(#inno-setup-ball)">
+          <rect x="30" y="24" width="208" height="208" fill="#0068c9" />
+          <circle cx="117" cy="111" r="104" fill="#4fb8ee" />
+          <circle cx="99" cy="85" r="22" fill="#e3f4fd" />
+        </g>
+        <circle cx="134" cy="128" r="104" fill="none" stroke="#002437" strokeWidth="8" />
+        <path fill="#002437" d="M73.4 96.9C80.5 90.9 88.7 85.7 97 81.3C90.9 87.5 84.5 94.5 79.3 102.2L78.6 103.3L72.4 97.8Z" />
+        <path
+          fill="#ffffff"
+          stroke="#002437"
+          strokeWidth="8"
+          d="M76 100C43 128 16 158.5 16 190C16 212 36 228 66 228C101 228 130 214.6 160 196C180 183.6 196 168 212 153L212 192L240 164L240 105L191 105L161 135L198 135C178 155 125 189.5 83 189.5C62 189.5 46 176 46 165C46 144 66 115 76 100Z"
+        />
       </svg>
     );
   }

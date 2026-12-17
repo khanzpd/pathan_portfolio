@@ -5,6 +5,7 @@
  *   public/images/Profile.png                   portrait, about 4:5, 1200px+
  *   public/images/projects/convergio.jpg        16:10, 1600px+
  *   public/images/projects/console.jpg
+ *   public/images/projects/support-desk.jpg
  *   public/images/projects/ecpos.jpg
  *   public/images/projects/beroe.jpg
  *   public/images/projects/finestra.jpg
@@ -247,8 +248,31 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "ecpos",
+    slug: "support-desk",
     index: "03",
+    name: "RC Support Desk",
+    title: "Customer support and ticket management",
+    summary:
+      "A feature-rich customer support platform designed to streamline ticket management, automate email communication, and improve support team productivity through intelligent workflows and centralized analytics.",
+    context: "Reliance Corporation · Team Lead",
+    image: "/images/projects/support-desk.jpg",
+    fallback: "/images/projects/support-desk.svg",
+    stack: ["Laravel 10", "Vue.js", "Inertia.js", "MySQL", "Redis", "PHP 8.1", "Tailwind CSS", "Pusher"],
+    highlights: [
+      "Ticket lifecycle from creation to resolution, with department assignment and priority",
+      "Comments, file attachments, SLA monitoring, filtering, and ticket exports",
+      "Roles for Admin, Manager, General, and Customer, with department-level visibility",
+      "Automated acknowledgment and status emails, each carrying a unique ticket reference",
+      "IMAP intake that turns incoming email into support tickets",
+      "Dashboard for open, closed, overdue, and unassigned tickets, by department and category",
+      "Customer portal for public ticket submission, FAQ, and a knowledge base",
+      "Pusher live chat, canned responses, and configurable business hours",
+      "Structured closure comments and department-linked contacts for resolution tracking",
+    ],
+  },
+  {
+    slug: "ecpos",
+    index: "04",
     name: "EcPOS",
     title: "Retail and restaurant POS for Windows",
     summary:
@@ -281,7 +305,7 @@ export const projects: Project[] = [
   },
   {
     slug: "beroe",
-    index: "04",
+    index: "05",
     name: "Beroe Live.ai",
     title: "Supplier, category, and risk intelligence",
     summary:
@@ -301,7 +325,7 @@ export const projects: Project[] = [
   },
   {
     slug: "finestra",
-    index: "05",
+    index: "06",
     name: "Finestra BPA",
     title: "Banking product setup portal",
     summary:
@@ -365,7 +389,7 @@ export const skillGroups = [
       "Postman",
       "Composer",
       "npm",
-      "Maven",
+      "Inno Setup",
       "JUnit",
     ],
   },

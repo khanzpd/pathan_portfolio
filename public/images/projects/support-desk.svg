@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Abstract visual for RC Support Desk">
+  <rect width="1200" height="750" fill="#13141a"/>
+  <g fill="none" stroke="#f3efe6" stroke-opacity="0.08">
+    <path d="M70 70 H1130 M70 200 H1130 M70 680 H1130"/>
+    <path d="M70 70 V680 M420 70 V680 M1130 70 V680"/>
+  </g>
+  <rect x="90" y="100" width="300" height="70" fill="#1c1d24" stroke="#d7b57a"/>
+  <rect x="90" y="190" width="300" height="140" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.22"/>
+  <rect x="90" y="350" width="300" height="140" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.22"/>
+  <rect x="90" y="510" width="300" height="140" fill="#1c1d24" stroke="#ff5a2a" stroke-opacity="0.7"/>
+  <rect x="460" y="100" width="640" height="420" fill="#1c1d24" stroke="#d7b57a" stroke-opacity="0.55"/>
+  <rect x="490" y="140" width="180" height="64" fill="#121318" stroke="#f3efe6" stroke-opacity="0.18"/>
+  <rect x="690" y="140" width="180" height="64" fill="#121318" stroke="#f3efe6" stroke-opacity="0.18"/>
+  <rect x="890" y="140" width="180" height="64" fill="#121318" stroke="#d7b57a" stroke-opacity="0.7"/>
+  <rect x="490" y="240" width="580" height="36" fill="#121318"/>
+  <rect x="490" y="292" width="580" height="36" fill="#121318"/>
+  <rect x="490" y="344" width="580" height="36" fill="#121318"/>
+  <rect x="490" y="396" width="420" height="36" fill="#121318"/>
+  <rect x="460" y="550" width="300" height="100" fill="#1c1d24" stroke="#f3efe6" stroke-opacity="0.2"/>
+  <rect x="780" y="550" width="320" height="100" fill="#1c1d24" stroke="#d7b57a" stroke-opacity="0.45"/>
+  <circle cx="118" cy="135" r="6" fill="#ff5a2a"/>
+  <text x="140" y="142" font-family="ui-monospace, monospace" font-size="16" letter-spacing="4" fill="#d7b57a">OPEN</text>
+  <text x="114" y="268" font-family="Georgia, serif" font-size="28" fill="#f3efe6">Queue</text>
+  <text x="114" y="430" font-family="ui-monospace, monospace" font-size="14" letter-spacing="2" fill="#a39c91">SLA / ASSIGN</text>
+  <text x="114" y="590" font-family="ui-monospace, monospace" font-size="14" letter-spacing="2" fill="#ff5a2a">OVERDUE</text>
+  <text x="500" y="180" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2" fill="#a39c91">OPEN</text>
+  <text x="700" y="180" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2" fill="#a39c91">UNASSIGNED</text>
+  <text x="900" y="180" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2" fill="#d7b57a">RESOLVED</text>
+  <text x="510" y="264" font-family="ui-monospace, monospace" font-size="14" fill="#f3efe6">TKT-1042  Billing access</text>
+  <text x="510" y="316" font-family="ui-monospace, monospace" font-size="14" fill="#f3efe6">TKT-1048  Email intake</text>
+  <text x="510" y="368" font-family="ui-monospace, monospace" font-size="14" fill="#f3efe6">TKT-1051  SLA breach</text>
+  <text x="510" y="420" font-family="ui-monospace, monospace" font-size="14" fill="#a39c91">TKT-1056  Portal request</text>
+  <text x="490" y="610" font-family="Georgia, serif" font-size="26" fill="#f3efe6">Live chat</text>
+  <text x="810" y="610" font-family="Georgia, serif" font-size="26" fill="#f3efe6">Reference</text>
+  <text x="70" y="730" font-family="ui-monospace, monospace" font-size="16" letter-spacing="5" fill="#a39c91">RC SUPPORT DESK</text>
+</svg>

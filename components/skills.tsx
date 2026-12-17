@@ -42,7 +42,7 @@ const notes: Record<string, string> = {
   Postman: "API client",
   Composer: "PHP packages",
   npm: "Packages",
-  Maven: "Java build",
+  "Inno Setup": "Installers",
   JUnit: "Tests",
   Stripe: "Payments",
   PayFast: "Payments",
