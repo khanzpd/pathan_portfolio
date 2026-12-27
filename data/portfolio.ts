@@ -106,7 +106,7 @@ export const experience: Role[] = [
     company: "Reliance Corporation",
     logo: "/images/companies/reliancelogo.webp",
     title: "Team Lead",
-    period: "07/2025 — Present",
+    period: "10/2024 — Present",
     summary:
       "Leading the design, development, deployment, and delivery of enterprise multi-tenant SaaS applications, while managing technical teams and collaborating with stakeholders.",
     points: [
@@ -273,7 +273,7 @@ export const projects: Project[] = [
   {
     slug: "ecpos",
     index: "04",
-    name: "EcPOS",
+    name: "POS",
     title: "Retail and restaurant POS for Windows",
     summary:
       "A cross-platform point-of-sale system for retail and restaurants. It runs as a native Windows desktop app and also targets Android and iOS, covering billing, orders, kitchen display, cash and shift control, receipt printing, and fingerprint login — backed by a Laravel API and able to work against a local or main server.",

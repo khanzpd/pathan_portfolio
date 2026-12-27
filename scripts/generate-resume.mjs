@@ -21,7 +21,7 @@ const experience = [
   {
     company: "Reliance Corporation",
     title: "Team Lead",
-    period: "07/2025 — Present",
+    period: "10/2024 — Present",
     points: [
       "Lead cross-functional teams across enterprise multi-tenant SaaS applications",
       "Own architecture, delivery, UAT, and production releases",
